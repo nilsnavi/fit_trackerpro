@@ -41,4 +41,4 @@ slowapi==0.1.10
 
 # Logging and Monitoring
 structlog==26.1.0
-sentry-sdk==2.75.0
+sentry-sdk==3.0.1
