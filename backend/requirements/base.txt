@@ -26,11 +26,11 @@ email-validator==2.4.0
 # Only HS256 is used (see app/core/security/tokens.py), so PyJWT + cryptography
 # covers every code path without the vulnerable transitive dependency.
 pyjwt==2.15.1
-passlib[bcrypt]==1.7.4
+passlib[bcrypt]==1.9.5
 python-telegram-bot==22.8
 
 # HTTP Client
-httpx==0.28.1
+httpx==0.29.0
 aiohttp==3.14.5
 
 # Utilities
