@@ -8,5 +8,5 @@ pytest-cov==7.1.0
 pytest-mock==3.17.0
 psycopg2-binary==2.9.13
 aiosqlite==0.22.1
-fakeredis==2.40.0
+fakeredis==2.41.0
 ruff==0.17.6

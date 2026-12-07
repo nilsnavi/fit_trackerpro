@@ -4,8 +4,8 @@
 # every /api/v1/* request); 8.x is built for the new routing and requires
 # starlette>=1.0, which fastapi 0.141.x accepts.
 prometheus-fastapi-instrumentator==8.1.0
-fastapi==0.165.0
-uvicorn[standard]==0.54.0
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
 python-multipart==0.0.34
 gunicorn==26.2.0
 
@@ -17,7 +17,7 @@ psycopg[binary]==3.3.9
 
 # Pydantic and Validation
 pydantic==2.14.4
-pydantic-settings==2.16.3
+pydantic-settings==2.16.4
 email-validator==2.4.0
 
 # Authentication and Security
@@ -26,11 +26,11 @@ email-validator==2.4.0
 # Only HS256 is used (see app/core/security/tokens.py), so PyJWT + cryptography
 # covers every code path without the vulnerable transitive dependency.
 pyjwt==2.15.1
-passlib[bcrypt]==1.7.4
+passlib[bcrypt]==1.9.6
 python-telegram-bot==22.8
 
 # HTTP Client
-httpx==0.28.1
+httpx==0.29.0
 aiohttp==3.14.5
 
 # Utilities
